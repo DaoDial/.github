@@ -50,10 +50,10 @@
 <div align="center">
 <sub>
 
-<!-- LAST_UPDATED -->Last updated: December 12, 2026<!-- /LAST_UPDATED --> · <!-- DAYS_LIVE -->Platform live for **364 days**<!-- /DAYS_LIVE --> · <!-- API_STATUS -->API: **Down**<!-- /API_STATUS --> · <!-- SITE_STATUS -->Website: **Online**<!-- /SITE_STATUS --> · <!-- APP_STATUS -->Web App: **Down**<!-- /APP_STATUS -->
+<!-- LAST_UPDATED -->Last updated: December 13, 2026<!-- /LAST_UPDATED --> · <!-- DAYS_LIVE -->Platform live for **365 days**<!-- /DAYS_LIVE --> · <!-- API_STATUS -->API: **Down**<!-- /API_STATUS --> · <!-- SITE_STATUS -->Website: **Online**<!-- /SITE_STATUS --> · <!-- APP_STATUS -->Web App: **Down**<!-- /APP_STATUS -->
 
 </sub>
-<!-- LAST_CHECK -->2026-12-12T21:38:11Z<!-- /LAST_CHECK -->
+<!-- LAST_CHECK -->2026-12-13T20:57:15Z<!-- /LAST_CHECK -->
 </div>
 
 ## About DaoDial
